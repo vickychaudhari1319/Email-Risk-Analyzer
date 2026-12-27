@@ -1,0 +1,40 @@
+
+EMAIL 1 - SAFE
+Subject: Meeting Reminder
+Hello team, our weekly meeting is scheduled for Monday at 10 AM. Please review the agenda before joining.
+
+EMAIL 2 - SAFE
+Subject: Project Update
+Hello, the project report is ready. Please check the attached report during office hours.
+
+EMAIL 3 - SAFE
+Subject: Course Completion
+Congratulations! Your course has been completed successfully. Thank you for participating.
+
+EMAIL 4 - SAFE
+Subject: Holiday Notice
+Our office will remain closed on Friday due to a public holiday. Normal operations resume on Monday.
+
+EMAIL 5 - SAFE
+Subject: Newsletter
+Here is our monthly newsletter with company updates and announcements.
+
+EMAIL 6 - SUSPICIOUS
+Subject: Account Suspended
+Your account is suspended! Act immediately. Send your password and OTP to restore access. Visit http://paypa1.com/login
+
+EMAIL 7 - SUSPICIOUS
+Subject: Urgent Bank Verification
+Your bank account will be blocked immediately. Verify your bank details at http://192.0.2.10/verify
+
+EMAIL 8 - SUSPICIOUS
+Subject: Prize Winner
+You won a prize! Claim immediately at http://bit.ly/fake-prize and provide your password.
+
+EMAIL 9 - SUSPICIOUS
+Subject: Security Alert
+Your account is at risk. Confirm your OTP and password immediately using the attached file.
+
+EMAIL 10 - SUSPICIOUS
+Subject: Payment Required
+Your payment is overdue. Account suspended unless you verify your bank details immediately at http://paypa1.com
